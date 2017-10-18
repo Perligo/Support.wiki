@@ -1,1 +1,1 @@
-[Perligo Website](https://www.perligo.co/) | [Support Home](https://github.com/Perligo/Support/wiki) | [Free Registeration](https://app.perligo.co/#/register) |[Login](https://app.perligo.co/#/login) |[Back to Top](#top)
+[Perligo Website](https://www.perligo.co/) | [Support Home](https://github.com/Perligo/Support/wiki) | [Free Registeration](https://app.perligo.co/#/register) | [Login](https://app.perligo.co/#/login) | [Back to Top](#top)
