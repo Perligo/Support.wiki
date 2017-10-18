@@ -13,5 +13,5 @@ Perligo is an eLearning Review Tool and Feedback Manager which supports all the 
 
 | Registration Guide         | Application Guide             | FAQs             | Issue Log    |
 |----------------------------|---------------------------------|-------------------------------|-------------------------------|
-| [Registration Guide](Registration Page) | [Application Guide](Using Perligo) |  [FAQs](blank) | [View/Add Issues](https://github.com/Perligo/Support/issues) 
+| [Registration Guide](https://github.com/Perligo/Support/wiki/Registration-Guide) | [Application Guide](Using Perligo) |  [FAQs](blank) | [View/Add Issues](https://github.com/Perligo/Support/issues) 
 | A step-by-step guide to registration and login into Perligo | A step-by-step guide to use Perligo Application | Detailed answers to Frequently Asked Questions | View Existing or add new issues to the github repo
